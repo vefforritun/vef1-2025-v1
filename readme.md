@@ -26,10 +26,10 @@ Setja skal upp verkefni á Netlify með því að hlaða upp skrám með „manu
 
 ## Mat
 
-- 20% – Forsíða og síða settar upp skv. forskrift.
-- 20% – Um síða sett upp skv. forskrift.
-- 20% – Mynd birt á um síðu.
-- 20% – Verkefni aðgengilegt á vef gegnum Netlify og rétt sett upp þar.
+- 20% — Forsíða sett upp skv. forskrift.
+- 20% — Um síða sett upp skv. forskrift.
+- 20% — Mynd birt á um síðu.
+- 20% — Verkefni aðgengilegt á vef gegnum Netlify og rétt sett upp þar.
 - 20% — Verkefni birtist rétt í minni skjám/síma.
 
 ## Sett fyrir
@@ -42,7 +42,7 @@ Skila skal í Canvas, seinasta lagi fyrir lok dags fimmtudaginn 28. ágúst 2025
 
 Skilaboð skulu innihalda bæði:
 
-- zip skrá með `index.html` og `about.html` skrám (eða hlekkur á GitHub).
+- zip skrá með `index.html`, `about.html` skrám og `img/` möppunni ásamt mynd (eða hlekkur á GitHub).
 - slóð á verkefni keyrandi á Netlify, sett sem athugasemd við skil á Canvas.
 
 Athugið að það er **ekki nóg** að eingöngu setja athugasemd, skila þarf verkefni sérstaklega. Verkefnum sem ekki er skilað fá ekki einkunn.
